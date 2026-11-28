@@ -38,5 +38,5 @@ Thank you.`
   );
   document.getElementById("form-note").textContent =
     "Your email app should open with the enquiry ready. Please review it and press Send.";
-  window.location.href = `mailto:sperthcleaning@gmail.com?subject=${subject}&body=${body}`;
+  window.location.href = `mailto:senperthcleaningwa@gmail.com?subject=${subject}&body=${body}`;
 });
